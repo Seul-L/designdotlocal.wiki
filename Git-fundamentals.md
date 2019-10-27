@@ -67,5 +67,5 @@ A useful command to run frequently is `git status`. This command will inform you
 - Your current workspace branch
 
 ## Creating a Pull Request
-The `master` is only ever updated through a PR. Please do not push directly to `master`, there will be safeguards in place to avoid accidentally doing that. The better option is to create a new upstream branch, push changes to Github, create a PR merging changes back into `master`. Add one other developer to review the changes and have them approve. After they approve you may `squash and merge` your changes to `master`.
+The `master` is only ever updated through a PR. Please do not push directly to `master`, there will be safeguards in place to avoid accidentally doing that. The better option is to create a new upstream branch, push changes to Github and then create a PR merging changes back into `master`. Add a developer to review the changes and have them approve it. After they approve you may `squash and merge` your changes to `master`.
 
